@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ISO 9001:2015 Gap Analyzer</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+<div id="app">
+
+  <!-- Header -->
+  <header class="app-header">
+    <div class="logo-bar">
+      <span>&#9679;</span> ISO 9001:2015 Compliance Tool
+    </div>
+    <h1>Quality Manual Gap Analysis</h1>
+    <p>Compare your Quality Manual against ISO 9001:2015 requirements</p>
+  </header>
+
+  <!-- Step Progress Bar -->
+  <nav class="step-bar" aria-label="Steps">
+    <div class="step-dot" id="dot-1">
+      <div class="circle">1</div>
+      <div class="label">Upload</div>
+    </div>
+    <div class="step-connector" id="conn-1"></div>
+    <div class="step-dot" id="dot-2">
+      <div class="circle">2</div>
+      <div class="label">Confirm</div>
+    </div>
+    <div class="step-connector" id="conn-2"></div>
+    <div class="step-dot" id="dot-3">
+      <div class="circle">3</div>
+      <div class="label">Analyzing</div>
+    </div>
+    <div class="step-connector" id="conn-3"></div>
+    <div class="step-dot" id="dot-4">
+      <div class="circle">4</div>
+      <div class="label">Report</div>
+    </div>
+  </nav>
+
+  <!-- ── Step 1: Upload ── -->
+  <div class="step-panel" id="step-1">
+    <div class="card">
+      <h2 style="font-size:18px; margin-bottom:6px;">Upload Your Quality Manual</h2>
+      <p class="text-muted mb-16">Select your Quality Manual in PDF format. The analysis will compare it against all ISO 9001:2015 clauses.</p>
+
+      <div class="upload-zone" id="upload-zone">
+        <span class="upload-icon">📄</span>
+        <h3>Drop your PDF here</h3>
+        <p>or <span class="browse-link" id="browse-link">browse to select a file</span></p>
+        <p class="mt-8" style="font-size:12px; color:#94a3b8;">PDF format &nbsp;·&nbsp; Max 50 MB</p>
+      </div>
+      <input type="file" id="file-input" accept=".pdf" />
+
+      <div class="file-selected" id="file-selected">
+        <span class="file-icon">📋</span>
+        <span class="file-name" id="file-name"></span>
+        <span class="file-size" id="file-size"></span>
+        <button class="remove-btn" id="btn-remove-file" title="Remove file">✕</button>
+      </div>
+      <p class="replace-hint hidden" id="replace-hint"><span class="browse-link" id="replace-link">browse to select a file</span></p>
+
+      <div class="error-box hidden mt-16" id="upload-error"></div>
+
+      <div style="margin-top:24px; text-align:right;">
+        <button class="btn btn-primary" id="btn-upload-next" disabled>
+          Next &rarr;
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Step 2: Confirm ── -->
+  <div class="step-panel" id="step-2">
+    <div class="card">
+      <h2 style="font-size:18px; margin-bottom:6px;">Confirm Your Document</h2>
+      <p class="text-muted mb-16">Review what was detected in your Quality Manual before starting the analysis.</p>
+
+      <div style="font-weight:600; font-size:14px; margin-bottom:14px;">
+        📋 <span id="conf-filename"></span>
+      </div>
+
+      <div class="doc-info">
+        <div class="info-chip">
+          <div class="num" id="conf-pages">—</div>
+          <div class="lbl">Pages</div>
+        </div>
+        <div class="info-chip">
+          <div class="num" id="conf-sections">—</div>
+          <div class="lbl">Sections Detected</div>
+        </div>
+      </div>
+
+      <p style="font-size:13px; font-weight:600; margin-bottom:8px; color:#374151;">Detected headings</p>
+      <div class="headings-list" id="headings-list"></div>
+
+      <div style="display:flex; gap:12px; justify-content:space-between; margin-top:8px;">
+        <button class="btn btn-secondary" id="btn-back-upload">&larr; Back</button>
+        <button class="btn btn-primary" id="btn-start-analysis">Run Gap Analysis &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Step 3: Analyzing ── -->
+  <div class="step-panel" id="step-3">
+    <div class="card">
+      <h2 style="font-size:18px; margin-bottom:6px;">Analyzing Your Quality Manual</h2>
+
+      <div class="analysis-notice">
+        <div class="icon">⏱️</div>
+        <div>
+          <p><strong>This process typically takes 3–5 minutes.</strong> Each clause of ISO 9001:2015 is being individually reviewed against your Quality Manual using AI. Please keep this window open.</p>
+        </div>
+      </div>
+
+      <div class="spinner-wrap" id="spinner-wrap">
+        <div class="spinner"></div>
+        <span id="spinner-status">Starting analysis…</span>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span>Progress</span>
+          <span id="progress-text">—</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill" id="progress-bar-fill"></div>
+        </div>
+      </div>
+
+      <p style="font-size:13px; font-weight:600; margin-bottom:8px; color:#374151;">Clause-by-clause results</p>
+      <div class="clause-log" id="clause-log"></div>
+
+      <div class="error-box hidden mt-16" id="analysis-error"></div>
+    </div>
+  </div>
+
+  <!-- ── Step 4: Report ── -->
+  <div class="step-panel" id="step-4">
+    <div class="card">
+
+      <!-- Persistent report header -->
+      <div class="report-card-header">
+        <a class="report-qm-link" id="report-qm-link" href="#" target="_blank" rel="noopener noreferrer">—</a>
+        <div class="report-card-actions">
+          <button class="btn btn-success" id="btn-download-html">⬇ Download Report</button>
+          <button class="btn btn-secondary" id="btn-new-analysis">↺ New Analysis</button>
+        </div>
+      </div>
+
+      <!-- Tab bar -->
+      <div class="report-tabs">
+        <button class="report-tab active" id="tab-report" data-tab="report">Gap Analysis Report</button>
+        <button class="report-tab" id="tab-action-plan" data-tab="action-plan" disabled>Action Plan</button>
+      </div>
+
+      <!-- ── Gap Analysis Report panel ── -->
+      <div class="tab-panel active" id="panel-report">
+
+        <!-- Summary stats -->
+        <div class="report-summary">
+          <div class="stat-box addressed">
+            <div class="big" id="stat-addressed">—</div>
+            <div class="lab">Addressed</div>
+          </div>
+          <div class="stat-box partial">
+            <div class="big" id="stat-partial">—</div>
+            <div class="lab">Partial</div>
+          </div>
+          <div class="stat-box absent">
+            <div class="big" id="stat-absent">—</div>
+            <div class="lab">Absent</div>
+          </div>
+        </div>
+
+        <!-- Compliance bar -->
+        <div class="compliance-bar-wrap">
+          <div class="compliance-label">
+            Overall compliance: <span class="compliance-pct" id="compliance-pct-text">—</span>
+          </div>
+          <div class="progress-bar-bg" style="height:16px; margin-bottom:6px;">
+            <div class="progress-bar-fill" id="compliance-bar-fill" style="transition: width 0.6s ease;"></div>
+          </div>
+          <p class="text-muted" id="compliance-sub"></p>
+        </div>
+
+        <!-- Absent -->
+        <div class="findings-section">
+          <h3>Absent — Not Addressed</h3>
+          <div id="findings-absent"></div>
+        </div>
+
+        <!-- Partial -->
+        <div class="findings-section">
+          <h3>Partial — Incomplete Coverage</h3>
+          <div id="findings-partial"></div>
+        </div>
+
+        <!-- Addressed -->
+        <div class="findings-section">
+          <h3>Addressed — Fully Covered</h3>
+          <div id="findings-addressed"></div>
+        </div>
+
+        <!-- Error (hidden unless needed) -->
+        <div class="findings-section hidden" id="findings-error-wrap">
+          <h3>Requires Manual Review</h3>
+          <div id="findings-error"></div>
+        </div>
+      </div>
+
+      <!-- ── Action Plan panel ── -->
+      <div class="tab-panel" id="panel-action-plan">
+        <div id="action-plan-active-list"></div>
+
+        <details id="action-plan-completed-section" class="ap-collapsed-section hidden">
+          <summary>Completed (<span id="ap-completed-count">0</span>)</summary>
+          <div id="action-plan-completed-list"></div>
+        </details>
+
+        <details id="action-plan-deleted-section" class="ap-collapsed-section hidden">
+          <summary>Deleted (<span id="ap-deleted-count">0</span>)</summary>
+          <div id="action-plan-deleted-list"></div>
+        </details>
+      </div>
+
+    </div>
+  </div>
+
+</div><!-- /app -->
+
+<!-- Delete confirmation modal -->
+<div class="modal-overlay hidden" id="delete-modal">
+  <div class="modal">
+    <h3>Delete Action Item</h3>
+    <p id="delete-modal-clause-info"></p>
+    <textarea id="delete-modal-note" placeholder="Add a note (optional)"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-secondary" id="delete-modal-cancel">Cancel</button>
+      <button class="btn btn-danger" id="delete-modal-confirm">Delete</button>
+    </div>
+  </div>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,2393 @@
+{
+  "standard": "ISO 9001:2015",
+  "source": "IATF Checklist - v1.0.xlsx (sheet: ISO 9001-2015 4-10)",
+  "sections": [
+    {
+      "clause": "4",
+      "title": "Context of the organization",
+      "subclauses": [
+        {
+          "clause": "4.1",
+          "title": "Understanding the organization and its context",
+          "subclauses": [],
+          "requirements": [
+            "The organization shall determine external and internal issues that are relevant to its purpose and its strategic direction and that affect its ability to achieve the intended result(s) of its quality management system.",
+            "The organization shall monitor and review information about these external and internal issues."
+          ],
+          "documented_info": [],
+          "keywords": [
+            "ability",
+            "about",
+            "achieve",
+            "affect",
+            "context",
+            "direction",
+            "external",
+            "intended",
+            "internal",
+            "issues",
+            "monitor",
+            "purpose",
+            "result",
+            "review",
+            "strategic",
+            "understanding"
+          ]
+        },
+        {
+          "clause": "4.2",
+          "title": "Understanding the needs and expectations of interested parties",
+          "subclauses": [],
+          "requirements": [
+            "Due to their effect or potential effect on the organizationâ€™s ability to consistently provide products and\nservices that meet customer and applicable statutory and regulatory requirements, the organization\nshall determine:",
+            "a) the interested parties that are relevant to the quality management system;",
+            "b) the requirements of these interested parties that are relevant to the quality management system.",
+            "The organization shall monitor and review information about these interested parties and their relevant requirements."
+          ],
+          "documented_info": [],
+          "keywords": [
+            "ability",
+            "about",
+            "consistently",
+            "customer",
+            "effect",
+            "expectations",
+            "interested",
+            "meet",
+            "monitor",
+            "needs",
+            "parties",
+            "potential",
+            "products",
+            "regulatory",
+            "review",
+            "services",
+            "statutory",
+            "understanding"
+          ]
+        },
+        {
+          "clause": "4.3",
+          "title": "Determining the scope of the quality management system",
+          "subclauses": [],
+          "requirements": [
+            "The organization shall determine the boundaries and applicability of the quality management system to establish its scope.\nWhen determining this scope, the organization shall consider:",
+            "a) the external and internal issues referred to in 4.1;",
+            "b) the requirements of relevant interested parties referred to in 4.2;",
+            "c) the products and services of the organization.",
+            "The organization shall apply all the requirements of this International Standard if they are applicable within the determined scope of its quality management system.",
+            "The scope of the organizationâ€™s quality management system shall be available and be maintained as documented information. The scope shall state the types of products and services covered, and provide justification for any requirement of this International Standard that the organization determines is not applicable to the scope of its quality management system.",
+            "Conformity to this International Standard may only be claimed if the requirements determined as not being applicable do not affect the organizationâ€™s ability or responsibility to ensure the conformity of its\nproducts and services and the enhancement of customer satisfaction."
+          ],
+          "documented_info": [
+            "documented information"
+          ],
+          "keywords": [
+            "ability",
+            "affect",
+            "applicability",
+            "apply",
+            "available",
+            "being",
+            "boundaries",
+            "claimed",
+            "conformity",
+            "consider",
+            "covered",
+            "customer",
+            "determined",
+            "determines",
+            "determining",
+            "enhancement",
+            "establish",
+            "external",
+            "interested",
+            "internal"
+          ]
+        },
+        {
+          "clause": "4.4",
+          "title": "Quality management system and its processes",
+          "subclauses": [
+            {
+              "clause": "4.4.1",
+              "title": "",
+              "requirements": [
+                "The organization shall determine the processes needed for the quality management system and their application throughout the organization, and shall:",
+                "a) determine the inputs required and the outputs expected from these processes;",
+                "b) determine the sequence and interaction of these processes;",
+                "c) determine and apply the criteria and methods (including monitoring, measurements and related performance indicators) needed to ensure the effective operation and control of these processes;",
+                "d) determine the resources needed for these processes and ensure their availability;",
+                "e) assign the responsibilities and authorities for these processes;",
+                "f) address the risks and opportunities as determined in accordance with the requirements of 6.1;",
+                "g) evaluate these processes and implement any changes needed to ensure that these processes achieve their intended results;",
+                "h) improve the processes and the quality management system."
+              ],
+              "documented_info": [
+                "process diagrams/turtles"
+              ],
+              "keywords": [
+                "accordance",
+                "achieve",
+                "address",
+                "application",
+                "apply",
+                "assign",
+                "authorities",
+                "availability",
+                "changes",
+                "control",
+                "criteria",
+                "determined",
+                "effective",
+                "evaluate",
+                "expected",
+                "implement",
+                "improve",
+                "indicators",
+                "inputs",
+                "intended"
+              ]
+            },
+            {
+              "clause": "4.4.2",
+              "title": "To the extent necessary, the organization shall:",
+              "requirements": [
+                "a) maintain documented information to support the operation of its processes;",
+                "b) retain documented information to have confidence that the processes are being carried out as planned."
+              ],
+              "documented_info": [
+                "documented information"
+              ],
+              "keywords": [
+                "being",
+                "carried",
+                "confidence",
+                "extent",
+                "operation",
+                "planned",
+                "retain",
+                "support"
+              ]
+            }
+          ],
+          "requirements": [],
+          "documented_info": [],
+          "keywords": []
+        }
+      ],
+      "requirements": [],
+      "documented_info": [],
+      "keywords": [
+        "context"
+      ]
+    },
+    {
+      "clause": "5",
+      "title": "Leadership",
+      "subclauses": [
+        {
+          "clause": "5.1",
+          "title": "Leadership and commitment",
+          "subclauses": [
+            {
+              "clause": "5.1.1",
+              "title": "General",
+              "requirements": [
+                "Top management shall demonstrate leadership and commitment with respect to the quality management system by:",
+                "a) taking accountability for the effectiveness of the quality management system;",
+                "b) ensuring that the quality policy and quality objectives are established for the quality management system and are compatible with the context and strategic direction of the organization;",
+                "c) ensuring the integration of the quality management system requirements into the organizationâ€™s business processes;",
+                "d) promoting the use of the process approach and risk-based thinking;",
+                "e) ensuring that the resources needed for the quality management system are available;",
+                "f) communicating the importance of effective quality management and of conforming to the quality management system requirements;",
+                "g) ensuring that the quality management system achieves its intended results;",
+                "h) engaging, directing and supporting persons to contribute to the effectiveness of the quality management system;",
+                "i) promoting improvement;",
+                "j) supporting other relevant management roles to demonstrate their leadership as it applies to their areas of responsibility."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "accountability",
+                "achieves",
+                "applies",
+                "approach",
+                "areas",
+                "available",
+                "based",
+                "business",
+                "commitment",
+                "communicating",
+                "compatible",
+                "conforming",
+                "context",
+                "contribute",
+                "demonstrate",
+                "directing",
+                "direction",
+                "effective",
+                "effectiveness",
+                "engaging"
+              ]
+            },
+            {
+              "clause": "5.1.2",
+              "title": "Customer focus",
+              "requirements": [
+                "Top management shall demonstrate leadership and commitment with respect to customer focus by ensuring that:",
+                "a) customer and applicable statutory and regulatory requirements are determined, understood and consistently met;",
+                "b) the risks and opportunities that can affect conformity of products and services and the ability to enhance customer satisfaction are determined and addressed;",
+                "c) the focus on enhancing customer satisfaction is maintained."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "ability",
+                "addressed",
+                "affect",
+                "commitment",
+                "conformity",
+                "consistently",
+                "customer",
+                "demonstrate",
+                "determined",
+                "enhance",
+                "enhancing",
+                "ensuring",
+                "focus",
+                "leadership",
+                "maintained",
+                "opportunities",
+                "products",
+                "regulatory",
+                "respect",
+                "risks"
+              ]
+            }
+          ],
+          "requirements": [],
+          "documented_info": [],
+          "keywords": [
+            "commitment",
+            "leadership"
+          ]
+        },
+        {
+          "clause": "5.2",
+          "title": "Policy",
+          "subclauses": [
+            {
+              "clause": "5.2.1",
+              "title": "Developing the quality policy",
+              "requirements": [
+                "Top management shall establish, implement and maintain a quality policy that:",
+                "a) is appropriate to the purpose and context of the organization and supports its strategic direction;",
+                "b) provides a framework for setting quality objectives;",
+                "c) includes a commitment to satisfy applicable requirements;",
+                "d) includes a commitment to continual improvement of the quality management system."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "appropriate",
+                "commitment",
+                "context",
+                "continual",
+                "developing",
+                "direction",
+                "establish",
+                "framework",
+                "implement",
+                "improvement",
+                "includes",
+                "objectives",
+                "policy",
+                "provides",
+                "purpose",
+                "satisfy",
+                "setting",
+                "strategic",
+                "supports"
+              ]
+            },
+            {
+              "clause": "5.2.2",
+              "title": "Communicating the quality policy",
+              "requirements": [
+                "The quality policy shall:",
+                "a) be available and be maintained as documented information;",
+                "b) be communicated, understood and applied within the organization;",
+                "c) be available to relevant interested parties, as appropriate."
+              ],
+              "documented_info": [
+                "documented information"
+              ],
+              "keywords": [
+                "applied",
+                "appropriate",
+                "available",
+                "communicated",
+                "communicating",
+                "interested",
+                "maintained",
+                "parties",
+                "policy",
+                "understood",
+                "within"
+              ]
+            }
+          ],
+          "requirements": [],
+          "documented_info": [],
+          "keywords": [
+            "policy"
+          ]
+        },
+        {
+          "clause": "5.3",
+          "title": "Organizational roles, responsibilities and authorities",
+          "subclauses": [],
+          "requirements": [
+            "Top management shall ensure that the responsibilities and authorities for relevant roles are assigned, communicated and understood within the organization.",
+            "Top management shall assign the responsibility and authority for:",
+            "a) ensuring that the quality management system conforms to the requirements of this International Standard;",
+            "b) ensuring that the processes are delivering their intended outputs;",
+            "c) reporting on the performance of the quality management system and on opportunities for improvement (see 10.1), in particular to top management;",
+            "d) ensuring the promotion of customer focus throughout the organization;",
+            "e) ensuring that the integrity of the quality management system is maintained when changes to the quality management system are planned and implemented."
+          ],
+          "documented_info": [],
+          "keywords": [
+            "assign",
+            "assigned",
+            "authorities",
+            "authority",
+            "changes",
+            "communicated",
+            "conforms",
+            "customer",
+            "delivering",
+            "ensuring",
+            "focus",
+            "implemented",
+            "improvement",
+            "integrity",
+            "intended",
+            "international",
+            "maintained",
+            "opportunities",
+            "organizational",
+            "outputs"
+          ]
+        }
+      ],
+      "requirements": [],
+      "documented_info": [],
+      "keywords": [
+        "leadership"
+      ]
+    },
+    {
+      "clause": "6",
+      "title": "Planning",
+      "subclauses": [
+        {
+          "clause": "6.1",
+          "title": "Actions to address risks and opportunities",
+          "subclauses": [
+            {
+              "clause": "6.1.1",
+              "title": "",
+              "requirements": [
+                "a) give assurance that the quality management system can achieve its intended result(s);",
+                "b) enhance desirable effects;",
+                "c) prevent, or reduce, undesired effects;",
+                "d) achieve improvement."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "achieve",
+                "assurance",
+                "desirable",
+                "effects",
+                "enhance",
+                "give",
+                "improvement",
+                "intended",
+                "prevent",
+                "reduce",
+                "result",
+                "undesired"
+              ]
+            },
+            {
+              "clause": "6.1.2",
+              "title": "",
+              "requirements": [
+                "a) actions to address these risks and opportunities;",
+                "b) how to:",
+                "1) integrate and implement the actions into its quality management system processes (see 4.4);",
+                "2) evaluate the effectiveness of these actions.",
+                "Actions taken to address risks and opportunities shall be proportionate to the potential impact on the",
+                "conformity of products and services."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "actions",
+                "address",
+                "conformity",
+                "effectiveness",
+                "evaluate",
+                "impact",
+                "implement",
+                "integrate",
+                "into",
+                "opportunities",
+                "potential",
+                "products",
+                "proportionate",
+                "risks",
+                "services",
+                "taken"
+              ]
+            }
+          ],
+          "requirements": [],
+          "documented_info": [],
+          "keywords": [
+            "actions",
+            "address",
+            "opportunities",
+            "risks"
+          ]
+        },
+        {
+          "clause": "6.2",
+          "title": "Quality objectives and planning to achieve them",
+          "subclauses": [
+            {
+              "clause": "6.2.1",
+              "title": "",
+              "requirements": [
+                "The quality objectives shall:",
+                "a) be consistent with the quality policy;",
+                "b) be measurable;",
+                "c) take into account applicable requirements;",
+                "d) be relevant to conformity of products and services and to enhancement of customer satisfaction;",
+                "e) be monitored;",
+                "f) be communicated;",
+                "g) be updated as appropriate.",
+                "The organization shall maintain documented information on the quality objectives."
+              ],
+              "documented_info": [
+                "documented information"
+              ],
+              "keywords": [
+                "account",
+                "appropriate",
+                "communicated",
+                "conformity",
+                "consistent",
+                "customer",
+                "enhancement",
+                "into",
+                "measurable",
+                "monitored",
+                "objectives",
+                "policy",
+                "products",
+                "satisfaction",
+                "services",
+                "take",
+                "updated"
+              ]
+            },
+            {
+              "clause": "6.2.2",
+              "title": "",
+              "requirements": [
+                "a) what will be done;",
+                "b) what resources will be required;",
+                "c) who will be responsible;",
+                "d) when it will be completed;",
+                "e) how the results will be evaluated."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "completed",
+                "done",
+                "evaluated",
+                "required",
+                "resources",
+                "responsible",
+                "results",
+                "what",
+                "will"
+              ]
+            }
+          ],
+          "requirements": [],
+          "documented_info": [],
+          "keywords": [
+            "achieve",
+            "objectives",
+            "planning",
+            "them"
+          ]
+        },
+        {
+          "clause": "6.3",
+          "title": "Planning of changes",
+          "subclauses": [],
+          "requirements": [
+            "The organization shall consider:",
+            "a) the purpose of the changes and their potential consequences;",
+            "b) the integrity of the quality management system;",
+            "c) the availability of resources;",
+            "d) the allocation or reallocation of responsibilities and authorities."
+          ],
+          "documented_info": [],
+          "keywords": [
+            "allocation",
+            "authorities",
+            "availability",
+            "changes",
+            "consequences",
+            "consider",
+            "integrity",
+            "planning",
+            "potential",
+            "purpose",
+            "reallocation",
+            "resources",
+            "responsibilities"
+          ]
+        }
+      ],
+      "requirements": [],
+      "documented_info": [],
+      "keywords": [
+        "planning"
+      ]
+    },
+    {
+      "clause": "7",
+      "title": "Support",
+      "subclauses": [
+        {
+          "clause": "7.1",
+          "title": "Resources",
+          "subclauses": [
+            {
+              "clause": "7.1.1",
+              "title": "General",
+              "requirements": [
+                "The organization shall consider:",
+                "a) the capabilities of, and constraints on, existing internal resources;",
+                "b) what needs to be obtained from external providers."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "capabilities",
+                "consider",
+                "constraints",
+                "existing",
+                "external",
+                "general",
+                "internal",
+                "needs",
+                "obtained",
+                "providers",
+                "resources",
+                "what"
+              ]
+            },
+            {
+              "clause": "7.1.2",
+              "title": "People",
+              "requirements": [],
+              "documented_info": [],
+              "keywords": [
+                "people"
+              ]
+            },
+            {
+              "clause": "7.1.3",
+              "title": "Infrastructure",
+              "requirements": [
+                "a) buildings and associated utilities;",
+                "b) equipment, including hardware and software;",
+                "c) transportation resources;",
+                "d) information and communication technology."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "associated",
+                "buildings",
+                "communication",
+                "equipment",
+                "hardware",
+                "infrastructure",
+                "resources",
+                "software",
+                "technology",
+                "transportation",
+                "utilities"
+              ]
+            },
+            {
+              "clause": "7.1.4",
+              "title": "Environment for the operation of processes",
+              "requirements": [
+                "The organization shall determine, provide and maintain the environment necessary for the operation of its processes and to achieve conformity of products and services.",
+                "a) social (e.g. non-discriminatory, calm, non-confrontational);",
+                "b) psychological (e.g. stress-reducing, burnout prevention, emotionally protective);",
+                "c) physical (e.g. temperature, heat, humidity, light, airflow, hygiene, noise).",
+                "These factors can differ substantially depending on the products and services provided."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "achieve",
+                "airflow",
+                "burnout",
+                "calm",
+                "conformity",
+                "confrontational",
+                "depending",
+                "differ",
+                "discriminatory",
+                "emotionally",
+                "environment",
+                "factors",
+                "heat",
+                "humidity",
+                "hygiene",
+                "light",
+                "noise",
+                "operation",
+                "physical",
+                "prevention"
+              ]
+            },
+            {
+              "clause": "7.1.5",
+              "title": "Monitoring and measuring resources",
+              "requirements": [
+                "The organization shall determine and provide the resources needed to ensure valid and reliable results when monitoring or measuring is used to verify the conformity of products and services to requirements.",
+                "The organization shall ensure that the resources provided:",
+                "a) are suitable for the specific type of monitoring and measurement activities being undertaken;",
+                "b) are maintained to ensure their continuing fitness for their purpose.",
+                "The organization shall retain appropriate documented information as evidence of fitness for purpose of the monitoring and measurement resources."
+              ],
+              "documented_info": [
+                "documented information"
+              ],
+              "keywords": [
+                "activities",
+                "appropriate",
+                "being",
+                "conformity",
+                "continuing",
+                "evidence",
+                "fitness",
+                "maintained",
+                "measurement",
+                "measuring",
+                "monitoring",
+                "needed",
+                "products",
+                "provided",
+                "purpose",
+                "reliable",
+                "resources",
+                "results",
+                "retain",
+                "services"
+              ]
+            },
+            {
+              "clause": "7.1.6",
+              "title": "Organizational knowledge",
+              "requirements": [
+                "The organization shall determine the knowledge necessary for the operation of its processes and to achieve conformity of products and services.",
+                "This knowledge shall be maintained and be made available to the extent necessary.",
+                "When addressing changing needs and trends, the organization shall consider its current knowledge and determine how to acquire or access any necessary additional knowledge and required updates.",
+                "a) internal sources (e.g. intellectual property; knowledge gained from experience; lessons learned from failures and successful projects; capturing and sharing undocumented knowledge and experience; the results of improvements in processes, products and services);",
+                "b) external sources (e.g. standards; academia; conferences; gathering knowledge from customers or external providers)."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "academia",
+                "access",
+                "achieve",
+                "acquire",
+                "additional",
+                "addressing",
+                "available",
+                "capturing",
+                "changing",
+                "conferences",
+                "conformity",
+                "consider",
+                "current",
+                "customers",
+                "experience",
+                "extent",
+                "external",
+                "failures",
+                "gained",
+                "gathering"
+              ]
+            }
+          ],
+          "requirements": [],
+          "documented_info": [],
+          "keywords": [
+            "resources"
+          ]
+        },
+        {
+          "clause": "7.2",
+          "title": "Competence",
+          "subclauses": [],
+          "requirements": [
+            "The organization shall:",
+            "a) determine the necessary competence of person(s) doing work under its control that affects the performance and effectiveness of the quality management system;",
+            "b) ensure that these persons are competent on the basis of appropriate education, training, or experience;",
+            "c) where applicable, take actions to acquire the necessary competence, and evaluate the effectiveness of the actions taken;",
+            "d) retain appropriate documented information as evidence of competence."
+          ],
+          "documented_info": [
+            "documented information"
+          ],
+          "keywords": [
+            "acquire",
+            "actions",
+            "affects",
+            "appropriate",
+            "basis",
+            "competence",
+            "competent",
+            "control",
+            "doing",
+            "education",
+            "effectiveness",
+            "evaluate",
+            "evidence",
+            "experience",
+            "performance",
+            "person",
+            "persons",
+            "retain",
+            "take",
+            "taken"
+          ]
+        },
+        {
+          "clause": "7.3",
+          "title": "Awareness",
+          "subclauses": [],
+          "requirements": [
+            "The organization shall ensure that persons doing work under the organizationâ€™s control are aware of:",
+            "a) the quality policy;",
+            "b) relevant quality objectives;",
+            "c) their contribution to the effectiveness of the quality management system, including the benefits of improved performance;",
+            "d) the implications of not conforming with the quality management system requirements."
+          ],
+          "documented_info": [],
+          "keywords": [
+            "aware",
+            "awareness",
+            "benefits",
+            "conforming",
+            "contribution",
+            "control",
+            "doing",
+            "effectiveness",
+            "implications",
+            "improved",
+            "objectives",
+            "performance",
+            "persons",
+            "policy",
+            "under",
+            "work"
+          ]
+        },
+        {
+          "clause": "7.4",
+          "title": "Communication",
+          "subclauses": [],
+          "requirements": [
+            "The organization shall determine the internal and external communications relevant to the quality management system, including:",
+            "a) on what it will communicate;",
+            "b) when to communicate;",
+            "c) with whom to communicate;",
+            "d) how to communicate;",
+            "e) who communicates."
+          ],
+          "documented_info": [],
+          "keywords": [
+            "communicate",
+            "communicates",
+            "communication",
+            "communications",
+            "external",
+            "internal",
+            "what",
+            "whom",
+            "will"
+          ]
+        },
+        {
+          "clause": "7.5",
+          "title": "Documented information",
+          "subclauses": [
+            {
+              "clause": "7.5.1",
+              "title": "General",
+              "requirements": [
+                "a) documented information required by this International Standard;",
+                "b) documented information determined by the organization as being necessary for the effectiveness of the quality management system.",
+                "â€” the size of organization and its type of activities, processes, products and services;",
+                "â€” the complexity of processes and their interactions;",
+                "â€” the competence of persons."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "activities",
+                "being",
+                "competence",
+                "complexity",
+                "determined",
+                "effectiveness",
+                "general",
+                "interactions",
+                "international",
+                "persons",
+                "products",
+                "required",
+                "services",
+                "size",
+                "standard",
+                "type"
+              ]
+            },
+            {
+              "clause": "7.5.2",
+              "title": "Creating and updating",
+              "requirements": [
+                "When creating and updating documented information, the organization shall ensure appropriate:",
+                "a) identification and description (e.g. a title, date, author, or reference number);",
+                "b) format (e.g. language, software version, graphics) and media (e.g. paper, electronic);",
+                "c) review and approval for suitability and adequacy."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "adequacy",
+                "appropriate",
+                "approval",
+                "author",
+                "creating",
+                "date",
+                "description",
+                "electronic",
+                "format",
+                "graphics",
+                "identification",
+                "language",
+                "media",
+                "number",
+                "paper",
+                "reference",
+                "review",
+                "software",
+                "suitability",
+                "title"
+              ]
+            },
+            {
+              "clause": "7.5.3",
+              "title": "Control of documented information",
+              "requirements": [
+                "Documented information required by the quality management system and by this International Standard shall be controlled to ensure:",
+                "a) it is available and suitable for use, where and when it is needed;",
+                "b) it is adequately protected (e.g. from loss of confidentiality, improper use, or loss of integrity).",
+                "For the control of documented information, the organization shall address the following activities, as applicable:",
+                "a) distribution, access, retrieval and use;",
+                "b) storage and preservation, including preservation of legibility;",
+                "c) control of changes (e.g. version control);",
+                "d) retention and disposition.",
+                "Documented information of external origin determined by the organization to be necessary for the planning and operation of the quality management system shall be identified as appropriate, and be controlled.",
+                "Documented information retained as evidence of conformity shall be protected from unintended alterations."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "access",
+                "activities",
+                "address",
+                "adequately",
+                "alterations",
+                "appropriate",
+                "available",
+                "changes",
+                "confidentiality",
+                "conformity",
+                "control",
+                "controlled",
+                "determined",
+                "disposition",
+                "distribution",
+                "evidence",
+                "external",
+                "following",
+                "identified",
+                "improper"
+              ]
+            }
+          ],
+          "requirements": [],
+          "documented_info": [],
+          "keywords": []
+        }
+      ],
+      "requirements": [],
+      "documented_info": [],
+      "keywords": [
+        "support"
+      ]
+    },
+    {
+      "clause": "8",
+      "title": "Operation",
+      "subclauses": [
+        {
+          "clause": "8.1",
+          "title": "Operational planning and control",
+          "subclauses": [],
+          "requirements": [
+            "The organization shall plan, implement and control the processes (see 4.4) needed to meet the requirements for the provision of products and services, and to implement the actions determined in Clause 6, by:",
+            "a) determining the requirements for the products and services;",
+            "b) establishing criteria for:",
+            "1) the processes;",
+            "2) the acceptance of products and services;",
+            "c) determining the resources needed to achieve conformity to the product and service requirements;",
+            "d) implementing control of the processes in accordance with the criteria;",
+            "e) determining and keeping documented information to the extent necessary:",
+            "1) to have confidence that the processes have been carried out as planned;",
+            "2) to demonstrate the conformity of products and services to their requirements.",
+            "The output of this planning shall be suitable for the organizationâ€™s operations.",
+            "The organization shall control planned changes and review the consequences of unintended changes, taking action to mitigate any adverse effects, as necessary.",
+            "The organization shall ensure that outsourced processes are controlled (see 8.4)."
+          ],
+          "documented_info": [
+            "documented information"
+          ],
+          "keywords": [
+            "acceptance",
+            "accordance",
+            "achieve",
+            "action",
+            "actions",
+            "adverse",
+            "carried",
+            "changes",
+            "clause",
+            "confidence",
+            "conformity",
+            "consequences",
+            "control",
+            "controlled",
+            "criteria",
+            "demonstrate",
+            "determined",
+            "determining",
+            "effects",
+            "establishing"
+          ]
+        },
+        {
+          "clause": "8.2",
+          "title": "Requirements for products and services",
+          "subclauses": [
+            {
+              "clause": "8.2.1",
+              "title": "Customer communication",
+              "requirements": [
+                "Communication with customers shall include:",
+                "a) providing information relating to products and services;",
+                "b) handling enquiries, contracts or orders, including changes;",
+                "c) obtaining customer feedback relating to products and services, including customer complaints;",
+                "d) handling or controlling customer property;",
+                "e) establishing specific requirements for contingency actions, when relevant."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "actions",
+                "changes",
+                "communication",
+                "complaints",
+                "contingency",
+                "contracts",
+                "controlling",
+                "customer",
+                "customers",
+                "enquiries",
+                "establishing",
+                "feedback",
+                "handling",
+                "include",
+                "obtaining",
+                "orders",
+                "products",
+                "property",
+                "providing",
+                "relating"
+              ]
+            },
+            {
+              "clause": "8.2.2",
+              "title": "Determining the requirements related to products and services",
+              "requirements": [
+                "When determining the requirements for the products and services to be offered to customers, the organization shall ensure that:",
+                "a) the requirements for the products and services are defined, including:",
+                "1) any applicable statutory and regulatory requirements;",
+                "2) those considered necessary by the organization;",
+                "b) the organization can meet the claims for the products and services it offers."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "claims",
+                "considered",
+                "customers",
+                "defined",
+                "determining",
+                "meet",
+                "offered",
+                "offers",
+                "products",
+                "regulatory",
+                "related",
+                "services",
+                "statutory",
+                "those"
+              ]
+            },
+            {
+              "clause": "8.2.3",
+              "title": "Review of requirements related to products and services",
+              "requirements": [
+                "The organization shall ensure that it has the ability to meet the requirements for products and services to be offered to customers. The organization shall conduct a review before committing to supply products and services to a customer, to include:",
+                "a) requirements specified by the customer, including the requirements for delivery and post delivery activities;",
+                "b) requirements not stated by the customer, but necessary for the specified or intended use, when known;",
+                "c) requirements specified by the organization;",
+                "d) statutory and regulatory requirements applicable to the products and services;",
+                "e) contract or order requirements differing from those previously expressed.",
+                "The organization shall ensure that contract or order requirements differing from those previously defined are resolved.",
+                "The customerâ€™s requirements shall be confirmed by the organization before acceptance, when the customer does not provide a documented statement of their requirements."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "ability",
+                "acceptance",
+                "activities",
+                "before",
+                "committing",
+                "conduct",
+                "confirmed",
+                "contract",
+                "customer",
+                "customers",
+                "defined",
+                "delivery",
+                "differing",
+                "does",
+                "expressed",
+                "include",
+                "intended",
+                "known",
+                "meet",
+                "offered"
+              ]
+            },
+            {
+              "clause": "8.2.4",
+              "title": "Changes to requirements for products and services",
+              "requirements": [
+                "The organization shall ensure that relevant documented information is amended, and that relevant persons are made aware of the changed requirements, when the requirements for products and services are changed."
+              ],
+              "documented_info": [
+                "documented information"
+              ],
+              "keywords": [
+                "amended",
+                "aware",
+                "changed",
+                "changes",
+                "made",
+                "persons",
+                "products",
+                "services"
+              ]
+            }
+          ],
+          "requirements": [],
+          "documented_info": [],
+          "keywords": [
+            "products",
+            "services"
+          ]
+        },
+        {
+          "clause": "8.3",
+          "title": "Design and development of products and services",
+          "subclauses": [
+            {
+              "clause": "8.3.1",
+              "title": "General",
+              "requirements": [],
+              "documented_info": [],
+              "keywords": [
+                "general"
+              ]
+            },
+            {
+              "clause": "8.3.2",
+              "title": "Design and development planning",
+              "requirements": [
+                "In determining the stages and controls for design and development, the organization shall consider:",
+                "a) the nature, duration and complexity of the design and development activities;",
+                "b) the required process stages, including applicable design and development reviews;",
+                "c) the required design and development verification and validation activities;",
+                "d) the responsibilities and authorities involved in the design and development process;",
+                "e) the internal and external resource needs for the design and development of products and services;",
+                "f) the need to control interfaces between persons involved in the design and development process;",
+                "g) the need for involvement of customers and users in the design and development process;",
+                "h) the requirements for subsequent provision of products and services;",
+                "i) the level of control expected for the design and development process by customers and other relevant interested parties;",
+                "j) the documented information needed to demonstrate that design and development requirements have been met."
+              ],
+              "documented_info": [
+                "documented information"
+              ],
+              "keywords": [
+                "activities",
+                "authorities",
+                "between",
+                "complexity",
+                "consider",
+                "control",
+                "controls",
+                "customers",
+                "demonstrate",
+                "design",
+                "determining",
+                "development",
+                "duration",
+                "expected",
+                "external",
+                "interested",
+                "interfaces",
+                "internal",
+                "involved",
+                "involvement"
+              ]
+            },
+            {
+              "clause": "8.3.3",
+              "title": "Design and development inputs",
+              "requirements": [
+                "The organization shall determine the requirements essential for the specific types of products and services to be designed and developed. The organization shall consider:",
+                "a) functional and performance requirements;",
+                "b) information derived from previous similar design and development activities;",
+                "c) statutory and regulatory requirements;",
+                "d) standards or codes of practice that the organization has committed to implement;",
+                "e) potential consequences of failure due to the nature of the products and services.",
+                "Inputs shall be adequate for design and development purposes, complete and unambiguous.",
+                "Conflicting design and development inputs shall be resolved.",
+                "The organization shall retain documented information on design and development inputs."
+              ],
+              "documented_info": [
+                "documented information"
+              ],
+              "keywords": [
+                "activities",
+                "adequate",
+                "codes",
+                "committed",
+                "complete",
+                "conflicting",
+                "consequences",
+                "consider",
+                "derived",
+                "design",
+                "designed",
+                "developed",
+                "development",
+                "essential",
+                "failure",
+                "functional",
+                "implement",
+                "inputs",
+                "nature",
+                "performance"
+              ]
+            },
+            {
+              "clause": "8.3.4",
+              "title": "Design and development controls",
+              "requirements": [
+                "The organization shall apply controls to the design and development process to ensure that:",
+                "a) the results to be achieved are defined;",
+                "b) reviews are conducted to evaluate the ability of the results of design and development to meet requirements;",
+                "c) verification activities are conducted to ensure that the design and development outputs meet the input requirements;",
+                "d) validation activities are conducted to ensure that the resulting products and services meet the requirements for the specified application or intended use;",
+                "e) any necessary actions are taken on problems determined during the reviews, or verification and validation activities;",
+                "f) documented information of these activities is retained."
+              ],
+              "documented_info": [
+                "documented information"
+              ],
+              "keywords": [
+                "ability",
+                "achieved",
+                "actions",
+                "activities",
+                "application",
+                "apply",
+                "conducted",
+                "controls",
+                "defined",
+                "design",
+                "determined",
+                "development",
+                "during",
+                "evaluate",
+                "input",
+                "intended",
+                "meet",
+                "outputs",
+                "problems",
+                "products"
+              ]
+            },
+            {
+              "clause": "8.3.5",
+              "title": "Design and development outputs",
+              "requirements": [
+                "The organization shall ensure that design and development outputs:",
+                "a) meet the input requirements;",
+                "b) are adequate for the subsequent processes for the provision of products and services;",
+                "c) include or reference monitoring and measuring requirements, as appropriate, and acceptance criteria;",
+                "d) specify the characteristics of the products and services that are essential for their intended purpose and their safe and proper provision.",
+                "The organization shall retain documented information on design and development outputs."
+              ],
+              "documented_info": [
+                "documented information"
+              ],
+              "keywords": [
+                "acceptance",
+                "adequate",
+                "appropriate",
+                "characteristics",
+                "criteria",
+                "design",
+                "development",
+                "essential",
+                "include",
+                "input",
+                "intended",
+                "measuring",
+                "meet",
+                "monitoring",
+                "outputs",
+                "products",
+                "proper",
+                "provision",
+                "purpose",
+                "reference"
+              ]
+            },
+            {
+              "clause": "8.3.6",
+              "title": "Design and development changes",
+              "requirements": [
+                "The organization shall identify, review and control changes made during, or subsequent to, the design and development of products and services, to the extent necessary to ensure that there is no adverse impact on conformity to requirements.",
+                "The organization shall retain documented information on:",
+                "a) design and development changes;",
+                "b) the results of reviews;",
+                "c) the authorization of the changes;",
+                "d) the actions taken to prevent adverse impacts."
+              ],
+              "documented_info": [
+                "documented information"
+              ],
+              "keywords": [
+                "actions",
+                "adverse",
+                "authorization",
+                "changes",
+                "conformity",
+                "control",
+                "design",
+                "development",
+                "during",
+                "extent",
+                "identify",
+                "impact",
+                "impacts",
+                "made",
+                "prevent",
+                "products",
+                "results",
+                "retain",
+                "review",
+                "reviews"
+              ]
+            }
+          ],
+          "requirements": [],
+          "documented_info": [],
+          "keywords": [
+            "design",
+            "development",
+            "products",
+            "services"
+          ]
+        },
+        {
+          "clause": "8.4",
+          "title": "Control of externally provided processes, products and services",
+          "subclauses": [
+            {
+              "clause": "8.4.1",
+              "title": "General",
+              "requirements": [
+                "The organization shall determine the controls to be applied to externally provided processes, products and services when:",
+                "a) products and services from external providers are intended for incorporation into the organizationâ€™s own products and services;",
+                "b) products and services are provided directly to the customer(s) by external providers on behalf of the organization;",
+                "c) a process, or part of a process, is provided by an external provider as a result of a decision by the organization.",
+                "The organization shall determine and apply criteria for the evaluation, selection, monitoring of performance, and re-evaluation of external providers, based on their ability to provide processes or products and services in accordance with requirements. The organization shall retain documented information of these activities and any necessary actions arising from the evaluations."
+              ],
+              "documented_info": [
+                "documented information"
+              ],
+              "keywords": [
+                "ability",
+                "accordance",
+                "actions",
+                "activities",
+                "applied",
+                "apply",
+                "arising",
+                "based",
+                "behalf",
+                "controls",
+                "criteria",
+                "customer",
+                "decision",
+                "directly",
+                "evaluation",
+                "evaluations",
+                "external",
+                "externally",
+                "general",
+                "incorporation"
+              ]
+            },
+            {
+              "clause": "8.4.2",
+              "title": "Type and extent of control",
+              "requirements": [
+                "The organization shall ensure that externally provided processes, products and services do not adversely affect the organizationâ€™s ability to consistently deliver conforming products and services to its customers.",
+                "The organization shall:",
+                "a) ensure that externally provided processes remain within the control of its quality management system;",
+                "b) define both the controls that it intends to apply to an external provider and those it intends to apply",
+                "to the resulting output;",
+                "c) take into consideration:",
+                "1) the potential impact of the externally provided processes, products and services on the organizationâ€™s ability to consistently meet customer and applicable statutory and regulatory requirements;",
+                "2) the effectiveness of the controls applied by the external provider;",
+                "d) determine the verification, or other activities, necessary to ensure that the externally provided processes, products and services meet requirements."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "ability",
+                "activities",
+                "adversely",
+                "affect",
+                "applied",
+                "apply",
+                "both",
+                "conforming",
+                "consideration",
+                "consistently",
+                "control",
+                "controls",
+                "customer",
+                "customers",
+                "define",
+                "deliver",
+                "effectiveness",
+                "extent",
+                "external",
+                "externally"
+              ]
+            },
+            {
+              "clause": "8.4.3",
+              "title": "Information for external providers",
+              "requirements": [
+                "The organization shall ensure the adequacy of requirements prior to their communication to the external provider.",
+                "The organization shall communicate to external providers its requirements for:",
+                "a) the processes, products and services to be provided;",
+                "b) the approval of:",
+                "1) products and services;",
+                "2) methods, processes and equipment",
+                "3) the release of products and services;",
+                "c) competence, including any required qualification of persons;",
+                "d) the external providersâ€™ interactions with the organization;",
+                "e) control and monitoring of the external providersâ€™ performance to be applied by the organization;",
+                "f) verification or validation activities that the organization, or its customer, intends to perform at the external providersâ€™ premises."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "activities",
+                "adequacy",
+                "applied",
+                "approval",
+                "communicate",
+                "communication",
+                "competence",
+                "control",
+                "customer",
+                "equipment",
+                "external",
+                "intends",
+                "interactions",
+                "methods",
+                "monitoring",
+                "perform",
+                "performance",
+                "persons",
+                "premises",
+                "prior"
+              ]
+            }
+          ],
+          "requirements": [],
+          "documented_info": [],
+          "keywords": [
+            "control",
+            "externally",
+            "products",
+            "provided",
+            "services"
+          ]
+        },
+        {
+          "clause": "8.5",
+          "title": "Production and service provision",
+          "subclauses": [
+            {
+              "clause": "8.5.1",
+              "title": "Control of production and service provision",
+              "requirements": [
+                "The organization shall implement production and service provision under controlled conditions.",
+                "Controlled conditions shall include, as applicable:",
+                "a) the availability of documented information that defines:",
+                "1) the characteristics of the products to be produced, the services to be provided, or the activities to be performed;",
+                "2) the results to be achieved;",
+                "b) the availability and use of suitable monitoring and measuring resources;",
+                "c) the implementation of monitoring and measurement activities at appropriate stages to verify that criteria for control of processes or outputs, and acceptance criteria for products and services, have been met;",
+                "d) the use of suitable infrastructure and environment for the operation of processes;",
+                "e) the appointment of competent persons, including any required qualification;",
+                "f) the validation, and periodic revalidation, of the ability to achieve planned results of the processes for production and service provision, where the resulting output cannot be verified by subsequent monitoring or measurement;",
+                "g) the implementation of actions to prevent human error;",
+                "h) the implementation of release, delivery and post-delivery activities.",
+                "maintenance"
+              ],
+              "documented_info": [
+                "documented information"
+              ],
+              "keywords": [
+                "ability",
+                "acceptance",
+                "achieve",
+                "achieved",
+                "actions",
+                "activities",
+                "appointment",
+                "appropriate",
+                "availability",
+                "cannot",
+                "characteristics",
+                "competent",
+                "conditions",
+                "control",
+                "controlled",
+                "criteria",
+                "defines",
+                "delivery",
+                "environment",
+                "error"
+              ]
+            },
+            {
+              "clause": "8.5.2",
+              "title": "Identification and traceability",
+              "requirements": [
+                "The organization shall use suitable means to identify outputs when it is necessary to ensure the conformity of products and services.",
+                "The organization shall identify the status of outputs with respect to monitoring and measurement requirements throughout production and service provision.",
+                "The organization shall control the unique identification of the outputs when traceability is a requirement, and shall retain the documented information necessary to enable traceability."
+              ],
+              "documented_info": [
+                "documented information"
+              ],
+              "keywords": [
+                "conformity",
+                "control",
+                "enable",
+                "identification",
+                "identify",
+                "means",
+                "measurement",
+                "monitoring",
+                "outputs",
+                "production",
+                "products",
+                "provision",
+                "respect",
+                "retain",
+                "service",
+                "services",
+                "status",
+                "suitable",
+                "throughout",
+                "traceability"
+              ]
+            },
+            {
+              "clause": "8.5.3",
+              "title": "Property belonging to customers or external providers",
+              "requirements": [
+                "The organization shall exercise care with property belonging to customers or external providers while it is under the organizationâ€™s control or being used by the organization.",
+                "The organization shall identify, verify, protect and safeguard customersâ€™ or external providersâ€™ property provided for use or incorporation into the products and services.",
+                "When the property of a customer or external provider is lost, damaged or otherwise found to be unsuitable for use, the organization shall report this to the customer or external provider and retain documented information on what has occurred."
+              ],
+              "documented_info": [
+                "documented information"
+              ],
+              "keywords": [
+                "being",
+                "belonging",
+                "care",
+                "control",
+                "customer",
+                "customers",
+                "damaged",
+                "exercise",
+                "external",
+                "found",
+                "identify",
+                "incorporation",
+                "into",
+                "lost",
+                "occurred",
+                "otherwise",
+                "products",
+                "property",
+                "protect",
+                "provided"
+              ]
+            },
+            {
+              "clause": "8.5.4",
+              "title": "Preservation",
+              "requirements": [],
+              "documented_info": [],
+              "keywords": [
+                "preservation"
+              ]
+            },
+            {
+              "clause": "8.5.5",
+              "title": "Post-delivery activities",
+              "requirements": [
+                "The organization shall meet requirements for post-delivery activities associated with the products and services.",
+                "In determining the extent of post-delivery activities that are required, the organization shall consider:",
+                "a) statutory and regulatory requirements;",
+                "b) the potential undesired consequences associated with its products and services;",
+                "c) the nature, use and intended lifetime of its products and services;",
+                "d) customer requirements;",
+                "e) customer feedback."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "activities",
+                "associated",
+                "consequences",
+                "consider",
+                "customer",
+                "delivery",
+                "determining",
+                "extent",
+                "feedback",
+                "intended",
+                "lifetime",
+                "meet",
+                "nature",
+                "post",
+                "potential",
+                "products",
+                "regulatory",
+                "required",
+                "services",
+                "statutory"
+              ]
+            },
+            {
+              "clause": "8.5.6",
+              "title": "Control of changes",
+              "requirements": [
+                "The organization shall review and control changes for production or service provision, to the extent necessary to ensure continuing conformity with requirements.",
+                "The organization shall retain documented information describing the results of the review of changes, the person(s) authorizing the change, and any necessary actions arising from the review."
+              ],
+              "documented_info": [
+                "documented information"
+              ],
+              "keywords": [
+                "actions",
+                "arising",
+                "authorizing",
+                "change",
+                "changes",
+                "conformity",
+                "continuing",
+                "control",
+                "describing",
+                "extent",
+                "person",
+                "production",
+                "provision",
+                "results",
+                "retain",
+                "review",
+                "service"
+              ]
+            }
+          ],
+          "requirements": [],
+          "documented_info": [],
+          "keywords": [
+            "production",
+            "provision",
+            "service"
+          ]
+        },
+        {
+          "clause": "8.6",
+          "title": "Release of products and services",
+          "subclauses": [],
+          "requirements": [
+            "The organization shall implement planned arrangements, at appropriate stages, to verify that the product and service requirements have been met.",
+            "The release of products and services to the customer shall not proceed until the planned arrangements have been satisfactorily completed, unless otherwise approved by a relevant authority and, as applicable, by the customer.",
+            "The organization shall retain documented information on the release of products and services. The documented information shall include:",
+            "a) evidence of conformity with the acceptance criteria;",
+            "b) traceability to the person(s) authorizing the release."
+          ],
+          "documented_info": [
+            "documented information"
+          ],
+          "keywords": [
+            "acceptance",
+            "appropriate",
+            "approved",
+            "arrangements",
+            "authority",
+            "authorizing",
+            "completed",
+            "conformity",
+            "criteria",
+            "customer",
+            "evidence",
+            "implement",
+            "include",
+            "otherwise",
+            "person",
+            "planned",
+            "proceed",
+            "product",
+            "products",
+            "release"
+          ]
+        },
+        {
+          "clause": "8.7",
+          "title": "Control of nonconforming outputs",
+          "subclauses": [
+            {
+              "clause": "8.7.1",
+              "title": "",
+              "requirements": [
+                "The organization shall take appropriate action based on the nature of the nonconformity and its effect on the conformity of products and services. This shall also apply to nonconforming products and services detected after delivery of products, during or after the provision of services.",
+                "The organization shall deal with nonconforming outputs in one or more of the following ways:",
+                "a) correction;",
+                "b) segregation, containment, return or suspension of provision of products and services;",
+                "c) informing the customer;",
+                "d) obtaining authorization for acceptance under concession.",
+                "Conformity to the requirements shall be verified when nonconforming outputs are corrected."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "acceptance",
+                "action",
+                "after",
+                "also",
+                "apply",
+                "appropriate",
+                "authorization",
+                "based",
+                "concession",
+                "conformity",
+                "containment",
+                "corrected",
+                "correction",
+                "customer",
+                "deal",
+                "delivery",
+                "detected",
+                "during",
+                "effect",
+                "following"
+              ]
+            },
+            {
+              "clause": "8.7.2",
+              "title": "",
+              "requirements": [
+                "a) describes the nonconformity;",
+                "b) describes the actions taken;",
+                "c) describes any concessions obtained;",
+                "d) identifies the authority deciding the action in respect of the nonconformity."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "action",
+                "actions",
+                "authority",
+                "concessions",
+                "deciding",
+                "describes",
+                "identifies",
+                "nonconformity",
+                "obtained",
+                "respect",
+                "taken"
+              ]
+            }
+          ],
+          "requirements": [],
+          "documented_info": [],
+          "keywords": [
+            "control",
+            "nonconforming",
+            "outputs"
+          ]
+        }
+      ],
+      "requirements": [],
+      "documented_info": [],
+      "keywords": [
+        "operation"
+      ]
+    },
+    {
+      "clause": "9",
+      "title": "Performance evaluation",
+      "subclauses": [
+        {
+          "clause": "9.1",
+          "title": "Monitoring, measurement, analysis and evaluation",
+          "subclauses": [
+            {
+              "clause": "9.1.1",
+              "title": "General",
+              "requirements": [
+                "a) what needs to be monitored and measured;",
+                "b) the methods for monitoring, measurement, analysis and evaluation needed to ensure valid results;",
+                "c) when the monitoring and measuring shall be performed;",
+                "d) when the results from monitoring and measurement shall be analyzed and evaluated.",
+                "The organization shall evaluate the performance and the effectiveness of the quality management system.",
+                "The organization shall retain appropriate documented information as evidence of the results."
+              ],
+              "documented_info": [
+                "documented information"
+              ],
+              "keywords": [
+                "analysis",
+                "analyzed",
+                "appropriate",
+                "effectiveness",
+                "evaluate",
+                "evaluated",
+                "evaluation",
+                "evidence",
+                "general",
+                "measured",
+                "measurement",
+                "measuring",
+                "methods",
+                "monitored",
+                "monitoring",
+                "needed",
+                "needs",
+                "performance",
+                "performed",
+                "results"
+              ]
+            },
+            {
+              "clause": "9.1.2",
+              "title": "Customer satisfaction",
+              "requirements": [
+                "The organization shall monitor customersâ€™ perceptions of the degree to which their needs and expectations have been fulfilled. The organization shall determine the methods for obtaining, monitoring and reviewing this information."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "customer",
+                "customers",
+                "degree",
+                "expectations",
+                "fulfilled",
+                "methods",
+                "monitor",
+                "monitoring",
+                "needs",
+                "obtaining",
+                "perceptions",
+                "reviewing",
+                "satisfaction"
+              ]
+            },
+            {
+              "clause": "9.1.3",
+              "title": "Analysis and evaluation",
+              "requirements": [
+                "The organization shall analyze and evaluate appropriate data and information arising from monitoring and measurement.",
+                "The results of analysis shall be used to evaluate:",
+                "a) conformity of products and services;",
+                "b) the degree of customer satisfaction;",
+                "c) the performance and effectiveness of the quality management system;",
+                "d) if planning has been implemented effectively;",
+                "e) the effectiveness of actions taken to address risks and opportunities;",
+                "f) the performance of external providers;",
+                "g) the need for improvements to the quality management system."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "actions",
+                "address",
+                "analysis",
+                "analyze",
+                "appropriate",
+                "arising",
+                "conformity",
+                "customer",
+                "data",
+                "degree",
+                "effectively",
+                "effectiveness",
+                "evaluate",
+                "evaluation",
+                "external",
+                "implemented",
+                "improvements",
+                "measurement",
+                "monitoring",
+                "need"
+              ]
+            }
+          ],
+          "requirements": [],
+          "documented_info": [],
+          "keywords": [
+            "analysis",
+            "evaluation",
+            "measurement",
+            "monitoring"
+          ]
+        },
+        {
+          "clause": "9.2",
+          "title": "Internal audit",
+          "subclauses": [
+            {
+              "clause": "9.2.1",
+              "title": "",
+              "requirements": [
+                "a) conforms to:",
+                "1) the organizationâ€™s own requirements for its quality management system;",
+                "2) the requirements of this International Standard;",
+                "b) is effectively implemented and maintained."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "conforms",
+                "effectively",
+                "implemented",
+                "international",
+                "maintained",
+                "standard"
+              ]
+            },
+            {
+              "clause": "9.2.2",
+              "title": "",
+              "requirements": [
+                "a) plan, establish, implement and maintain an audit programme(s) including the frequency, methods, responsibilities, planning requirements and reporting, which shall take into consideration the importance of the processes concerned, changes affecting the organization, and the results of previous audits;",
+                "b) define the audit criteria and scope for each audit;",
+                "c) select auditors and conduct audits to ensure objectivity and the impartiality of the audit process;",
+                "d) ensure that the results of the audits are reported to relevant management;",
+                "e) take appropriate correction and corrective actions without undue delay;",
+                "f) retain documented information as evidence of the implementation of the audit programme and the audit results."
+              ],
+              "documented_info": [
+                "documented information"
+              ],
+              "keywords": [
+                "actions",
+                "affecting",
+                "appropriate",
+                "audit",
+                "auditors",
+                "audits",
+                "changes",
+                "concerned",
+                "conduct",
+                "consideration",
+                "correction",
+                "corrective",
+                "criteria",
+                "define",
+                "delay",
+                "each",
+                "establish",
+                "evidence",
+                "frequency",
+                "impartiality"
+              ]
+            }
+          ],
+          "requirements": [],
+          "documented_info": [],
+          "keywords": [
+            "audit",
+            "internal"
+          ]
+        },
+        {
+          "clause": "9.3",
+          "title": "Management review",
+          "subclauses": [
+            {
+              "clause": "9.3.1",
+              "title": "General",
+              "requirements": [],
+              "documented_info": [],
+              "keywords": [
+                "general"
+              ]
+            },
+            {
+              "clause": "9.3.2",
+              "title": "Management review inputs",
+              "requirements": [
+                "The management review shall be planned and carried out taking into consideration:",
+                "a) the status of actions from previous management reviews;",
+                "b) changes in external and internal issues that are relevant to the quality management system;",
+                "c) information on the performance and effectiveness of the quality management system, including trends in:",
+                "1) customer satisfaction and feedback from relevant interested parties;",
+                "2) the extent to which quality objectives have been met;",
+                "3) process performance and conformity of products and services;",
+                "4) nonconformities and corrective actions;",
+                "5) monitoring and measurement results;",
+                "6) audit results;",
+                "7) the performance of external providers;",
+                "d) the adequacy of resources;",
+                "e) the effectiveness of actions taken to address risks and opportunities (see 6.1);",
+                "f) opportunities for improvement."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "actions",
+                "address",
+                "adequacy",
+                "audit",
+                "carried",
+                "changes",
+                "conformity",
+                "consideration",
+                "corrective",
+                "customer",
+                "effectiveness",
+                "extent",
+                "external",
+                "feedback",
+                "improvement",
+                "inputs",
+                "interested",
+                "internal",
+                "into",
+                "issues"
+              ]
+            },
+            {
+              "clause": "9.3.3",
+              "title": "Management review outputs",
+              "requirements": [
+                "The outputs of the management review shall include decisions and actions related to:",
+                "a) opportunities for improvement;",
+                "b) any need for changes to the quality management system;",
+                "c) resource needs.",
+                "The organization shall retain documented information as evidence of the results of management reviews."
+              ],
+              "documented_info": [
+                "documented information"
+              ],
+              "keywords": [
+                "actions",
+                "changes",
+                "decisions",
+                "evidence",
+                "improvement",
+                "include",
+                "need",
+                "needs",
+                "opportunities",
+                "outputs",
+                "related",
+                "resource",
+                "results",
+                "retain",
+                "review",
+                "reviews"
+              ]
+            }
+          ],
+          "requirements": [],
+          "documented_info": [],
+          "keywords": [
+            "review"
+          ]
+        }
+      ],
+      "requirements": [],
+      "documented_info": [],
+      "keywords": [
+        "evaluation",
+        "performance"
+      ]
+    },
+    {
+      "clause": "10",
+      "title": "Improvement",
+      "subclauses": [
+        {
+          "clause": "10.1",
+          "title": "General",
+          "subclauses": [],
+          "requirements": [
+            "These shall include:",
+            "a) improving products and services to meet requirements as well as to address future needs and expectations;",
+            "b) correcting, preventing or reducing undesired effects;",
+            "c) improving the performance and effectiveness of the quality management system."
+          ],
+          "documented_info": [],
+          "keywords": [
+            "address",
+            "correcting",
+            "effectiveness",
+            "effects",
+            "expectations",
+            "future",
+            "general",
+            "improving",
+            "include",
+            "meet",
+            "needs",
+            "performance",
+            "preventing",
+            "products",
+            "reducing",
+            "services",
+            "undesired",
+            "well"
+          ]
+        },
+        {
+          "clause": "10.2",
+          "title": "Nonconformity and corrective action",
+          "subclauses": [
+            {
+              "clause": "10.2.1",
+              "title": "",
+              "requirements": [
+                "a) react to the nonconformity and, as applicable:",
+                "1) take action to control and correct it;",
+                "2) deal with the consequences;",
+                "b) evaluate the need for action to eliminate the cause(s) of the nonconformity, in order that it does not recur or occur elsewhere, by:",
+                "1) reviewing and analyzing the nonconformity;",
+                "2) determining the causes of the nonconformity;",
+                "3) determining if similar nonconformities exist, or could potentially occur;",
+                "c) implement any action needed;",
+                "d) review the effectiveness of any corrective action taken;",
+                "e) update risks and opportunities determined during planning, if necessary;",
+                "f) make changes to the quality management system, if necessary.",
+                "Corrective actions shall be appropriate to the effects of the nonconformities encountered."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "action",
+                "actions",
+                "analyzing",
+                "appropriate",
+                "cause",
+                "causes",
+                "changes",
+                "consequences",
+                "control",
+                "correct",
+                "corrective",
+                "could",
+                "deal",
+                "determined",
+                "determining",
+                "does",
+                "during",
+                "effectiveness",
+                "effects",
+                "eliminate"
+              ]
+            },
+            {
+              "clause": "10.2.2",
+              "title": "",
+              "requirements": [
+                "a) the nature of the nonconformities and any subsequent actions taken;",
+                "b) the results of any corrective action."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "action",
+                "actions",
+                "corrective",
+                "nature",
+                "nonconformities",
+                "results",
+                "subsequent",
+                "taken"
+              ]
+            },
+            {
+              "clause": "10.2.3",
+              "title": "Problem solving",
+              "requirements": [
+                "The organization shall have a documented process(es) for problem solving including:",
+                "a) defined approaches for various types and scale of problems (e.g., new product development, current manufacturing issues, field failures, audit findings:",
+                "b) containment, interim actions, and related activities necessary for control of nonconforming outputs (see ISO 9001, Section 8.7);",
+                "c) root cause analysis, methodology used, analysis, and results;",
+                "d) implementation of systemic corrective actions, including consideration of the impact on similar processes and products;",
+                "e) verification of the effectiveness of implemented corrective actions;",
+                "f) reviewing and, where necessary, updating the appropriate documented information (e.g., PFMEA, control plan)",
+                "Where the customer has a specific prescribed processes, tools, or systems for problem solving, the organization shall use those processes, tools, or systems unless otherwise approved by the customer."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "actions",
+                "activities",
+                "analysis",
+                "approaches",
+                "appropriate",
+                "approved",
+                "audit",
+                "cause",
+                "consideration",
+                "containment",
+                "control",
+                "corrective",
+                "current",
+                "customer",
+                "defined",
+                "development",
+                "effectiveness",
+                "failures",
+                "field",
+                "findings"
+              ]
+            },
+            {
+              "clause": "10.2.4",
+              "title": "Error-proofing",
+              "requirements": [
+                "The organization shall have a documented process to determine the use of appropriate error-proofing methodologies.  Details of the method used shall be documented in the process risk analysis (such as PFMEA) and test frequencies shall be documented in the control plan.",
+                "The process shall include the testing of error-proofing devices for failure or simulated failure.  Records shall be maintained.  Challenge parts, when used, shall be identified, controlled, verified, and calibrated where feasible.  Error-proofing device failures shall have a reaction plan."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "analysis",
+                "appropriate",
+                "calibrated",
+                "challenge",
+                "control",
+                "controlled",
+                "details",
+                "device",
+                "devices",
+                "error",
+                "failure",
+                "failures",
+                "feasible",
+                "frequencies",
+                "identified",
+                "include",
+                "maintained",
+                "method",
+                "methodologies",
+                "parts"
+              ]
+            },
+            {
+              "clause": "10.2.5",
+              "title": "Warranty management systems",
+              "requirements": [
+                "When the organization is required to provide warranty for their product(s), the organization shall implement a warranty management process.  The organization shall include in the process a method for warranty part analysis, including NTF (no trouble found).  When specified by the customer, the organization shall implement the required warranty management process."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "analysis",
+                "customer",
+                "found",
+                "implement",
+                "include",
+                "method",
+                "part",
+                "product",
+                "required",
+                "specified",
+                "systems",
+                "trouble",
+                "warranty"
+              ]
+            },
+            {
+              "clause": "10.2.6",
+              "title": "Customer complaints and field failure test analysis",
+              "requirements": [
+                "The organization shall perform analysis on customer complaints and field failures, including any returned parts, and shall initiate problem solving and corrective action to prevent recurrence.",
+                "Where requested by the customer, this shall include analysis of the interaction of embedded software of the organization's product within the system of the final customer's product.",
+                "The organization shall communicate the results of testing/analysis to the customer and also within the organization."
+              ],
+              "documented_info": [],
+              "keywords": [
+                "action",
+                "also",
+                "analysis",
+                "communicate",
+                "complaints",
+                "corrective",
+                "customer",
+                "embedded",
+                "failure",
+                "failures",
+                "field",
+                "final",
+                "include",
+                "initiate",
+                "interaction",
+                "parts",
+                "perform",
+                "prevent",
+                "problem",
+                "product"
+              ]
+            }
+          ],
+          "requirements": [],
+          "documented_info": [],
+          "keywords": [
+            "action",
+            "corrective",
+            "nonconformity"
+          ]
+        },
+        {
+          "clause": "10.3",
+          "title": "Continual improvement",
+          "subclauses": [
+            {
+              "clause": "10.3.1",
+              "title": "Continual Improvement - supplemental",
+              "requirements": [
+                "The organization shall have a documented process for continual improvement.  The organization shall include in this process the following:",
+                "a) identification of the methodology used, objectives, measurement, effectiveness, and documented information",
+                "b) a manufacturing process improvement action plan with emphasis on the reduction of process variation and waste",
+                "c) risk analysis (such as FMEA)"
+              ],
+              "documented_info": [],
+              "keywords": [
+                "action",
+                "analysis",
+                "continual",
+                "effectiveness",
+                "emphasis",
+                "fmea",
+                "following",
+                "identification",
+                "improvement",
+                "include",
+                "manufacturing",
+                "measurement",
+                "methodology",
+                "objectives",
+                "plan",
+                "reduction",
+                "risk",
+                "supplemental",
+                "used",
+                "variation"
+              ]
+            }
+          ],
+          "requirements": [
+            "The organization shall continually improve the suitability, adequacy and effectiveness of the quality management system.",
+            "The organization shall consider the results of analysis and evaluation, and the outputs from management review, to determine if there are needs or opportunities that shall be addressed as part of continual improvement."
+          ],
+          "documented_info": [],
+          "keywords": [
+            "addressed",
+            "adequacy",
+            "analysis",
+            "consider",
+            "continual",
+            "continually",
+            "effectiveness",
+            "evaluation",
+            "improve",
+            "improvement",
+            "needs",
+            "opportunities",
+            "outputs",
+            "part",
+            "results",
+            "review",
+            "suitability",
+            "there"
+          ]
+        }
+      ],
+      "requirements": [],
+      "documented_info": [],
+      "keywords": [
+        "improvement"
+      ]
+    }
+  ]
+}
